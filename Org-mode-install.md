@@ -10,3 +10,6 @@ Then update the PATH variable:
 export PATH="/usr/local/opt/texinfo/bin:$PATH"
 ```
 
+Ref:
+
+https://www.mail-archive.com/emacs-orgmode@gnu.org/msg122959.html
